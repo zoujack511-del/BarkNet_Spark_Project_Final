@@ -1,0 +1,4 @@
+executors,cores_per_executor,total_cores,executor_memory_mib,trials,mean_fit_seconds,status,source_metrics,available_host_mib,estimated_host_budget_mib
+2,1,2,1024,3,126.32518533099937,Reused from executor memory experiment,results/07_02_rf_executor_memory/1024m_trial_01/metrics.json | results/07_02_rf_executor_memory/1024m_trial_02/metrics.json | results/07_02_rf_executor_memory/1024m_trial_03/metrics.json,,
+2,2,4,1024,1,85.89159763300268,Completed CPU experiment,results/07_04_rf_executor_cpu/1024m_2x2_trial_01/metrics.json,,
+4,1,4,1024,0,,Not run: estimated host memory above available RAM,,5540,6400

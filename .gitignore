@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/data/
+/results/**
+!/results/**/
+!/results/**/comparison.csv
+!/results/**/summary.csv
+!/results/**/summary.json
+!/results/**/metrics.json

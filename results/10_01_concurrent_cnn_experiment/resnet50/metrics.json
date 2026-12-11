@@ -1,0 +1,49 @@
+{
+  "model": "resnet50",
+  "epochs": 10,
+  "training_rows": 2581,
+  "test_rows": 739,
+  "distributed_processes": 2,
+  "training_hosts": [
+    "spark-worker-2",
+    "spark-worker-1"
+  ],
+  "batch_size_per_process": 4,
+  "processed_training_samples": 25820,
+  "fit_seconds": 1376.966976615,
+  "fit_start_epoch": 1797003218.189284,
+  "fit_end_epoch": 1797004595.1562743,
+  "prediction_seconds": 75.0708826199998,
+  "accuracy": 0.9959404600811907,
+  "class_metrics": {
+    "CHR": {
+      "precision": 1.0,
+      "recall": 0.9949409780775716,
+      "f1": 0.9974640743871513
+    },
+    "EPB": {
+      "precision": 0.9798657718120806,
+      "recall": 1.0,
+      "f1": 0.9898305084745762
+    }
+  },
+  "confusion_matrix": [
+    [
+      590,
+      3
+    ],
+    [
+      0,
+      146
+    ]
+  ],
+  "confusion_matrix_label_order": [
+    "CHR",
+    "EPB"
+  ],
+  "macro_precision": 0.9899328859060403,
+  "macro_recall": 0.9974704890387858,
+  "macro_f1": 0.9936472914308638,
+  "spark_application_id": "app-20261211153039-0001",
+  "total_seconds": 1643.0404712329998
+}

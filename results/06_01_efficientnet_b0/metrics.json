@@ -1,0 +1,47 @@
+{
+  "model": "efficientnet_b0",
+  "epochs": 10,
+  "training_rows": 2581,
+  "test_rows": 739,
+  "distributed_processes": 2,
+  "training_hosts": [
+    "spark-worker-2",
+    "spark-worker-1"
+  ],
+  "batch_size_per_process": 4,
+  "processed_training_samples": 25820,
+  "fit_seconds": 117.27557355599856,
+  "prediction_seconds": 50.68995058199653,
+  "accuracy": 1.0,
+  "class_metrics": {
+    "CHR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "EPB": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      593,
+      0
+    ],
+    [
+      0,
+      146
+    ]
+  ],
+  "confusion_matrix_label_order": [
+    "CHR",
+    "EPB"
+  ],
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "spark_application_id": "app-20261210223127-0001",
+  "total_seconds": 312.2438659289983
+}

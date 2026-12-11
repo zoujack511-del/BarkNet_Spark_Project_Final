@@ -1,0 +1,28 @@
+{
+  "mode": "concurrent",
+  "scale": 1,
+  "dataset": "unified",
+  "overall_seconds": 17.838000059127808,
+  "fit_overlap_seconds": 6.579184055328369,
+  "average_aggregate_cpu_percent": 481.55375,
+  "peak_cluster_memory_mib": 2862.296,
+  "resource_samples": 8,
+  "models": {
+    "lr": {
+      "spark_application_id": "app-20261211134623-0046",
+      "subset": null,
+      "training_rows": 2581,
+      "test_rows": 739,
+      "fit_seconds": 6.958236163998663,
+      "application_seconds": 15.876
+    },
+    "rf": {
+      "spark_application_id": "app-20261211134623-0045",
+      "subset": null,
+      "training_rows": 2581,
+      "test_rows": 739,
+      "fit_seconds": 8.392476020002505,
+      "application_seconds": 17.838
+    }
+  }
+}

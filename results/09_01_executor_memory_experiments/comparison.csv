@@ -1,0 +1,11 @@
+metric,512_mib,1024_mib
+concurrent_lr_fit_seconds,7.678102205994946,10.138704776996747
+concurrent_rf_fit_seconds,30.69622055599757,36.35110646999965
+sequential_overall_seconds,49.594,52.849
+concurrent_overall_seconds,40.72199988365173,49.378000020980835
+concurrent_fit_overlap_seconds,7.64812159538269,9.82646107673645
+concurrent_average_cpu_percent,281.4615,295.7366666666667
+concurrent_mean_memory_mib,2138.3028,2034.388
+concurrent_peak_memory_mib,3041.52,3153.96
+speedup,1.2178674952531008,1.0702944626664572
+time_reduction_percent,17.889261032278636,6.567768508428095

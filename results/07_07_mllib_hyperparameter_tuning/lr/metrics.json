@@ -1,0 +1,117 @@
+{
+  "model": "lr",
+  "spark_application_id": "app-20261211104340-0027",
+  "training_rows": 2581,
+  "test_rows": 739,
+  "folds": 3,
+  "executor_memory_mib": 1024,
+  "executor_cores": 2,
+  "total_executor_cores": 4,
+  "selection_metric": "weighted_f1",
+  "candidates": [
+    {
+      "parameters": {
+        "regParam": 0.001,
+        "elasticNetParam": 0.0
+      },
+      "mean_weighted_f1": 0.8566357224329954
+    },
+    {
+      "parameters": {
+        "regParam": 0.001,
+        "elasticNetParam": 0.5
+      },
+      "mean_weighted_f1": 0.8620927079427996
+    },
+    {
+      "parameters": {
+        "regParam": 0.001,
+        "elasticNetParam": 1.0
+      },
+      "mean_weighted_f1": 0.8614052305340637
+    },
+    {
+      "parameters": {
+        "regParam": 0.01,
+        "elasticNetParam": 0.0
+      },
+      "mean_weighted_f1": 0.7988959660283874
+    },
+    {
+      "parameters": {
+        "regParam": 0.01,
+        "elasticNetParam": 0.5
+      },
+      "mean_weighted_f1": 0.7885380304593733
+    },
+    {
+      "parameters": {
+        "regParam": 0.01,
+        "elasticNetParam": 1.0
+      },
+      "mean_weighted_f1": 0.7778942721919216
+    },
+    {
+      "parameters": {
+        "regParam": 0.1,
+        "elasticNetParam": 0.0
+      },
+      "mean_weighted_f1": 0.7509210172441435
+    },
+    {
+      "parameters": {
+        "regParam": 0.1,
+        "elasticNetParam": 0.5
+      },
+      "mean_weighted_f1": 0.7439281190528672
+    },
+    {
+      "parameters": {
+        "regParam": 0.1,
+        "elasticNetParam": 1.0
+      },
+      "mean_weighted_f1": 0.7439281190528672
+    }
+  ],
+  "best": {
+    "parameters": {
+      "regParam": 0.001,
+      "elasticNetParam": 0.5
+    },
+    "mean_weighted_f1": 0.8620927079427996
+  },
+  "cv_fit_seconds": 73.44149452599959,
+  "test": {
+    "accuracy": 0.8470906630581867,
+    "class_metrics": {
+      "CHR": {
+        "precision": 0.8669724770642202,
+        "recall": 0.9561551433389545,
+        "f1": 0.909382518043304
+      },
+      "EPB": {
+        "precision": 0.6941176470588235,
+        "recall": 0.4041095890410959,
+        "f1": 0.5108225108225107
+      }
+    },
+    "confusion_matrix": [
+      [
+        567,
+        26
+      ],
+      [
+        87,
+        59
+      ]
+    ],
+    "confusion_matrix_label_order": [
+      "CHR",
+      "EPB"
+    ],
+    "macro_precision": 0.7805450620615219,
+    "macro_recall": 0.6801323661900252,
+    "macro_f1": 0.7101025144329074,
+    "weighted_f1": 0.8306412987547576
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "accuracy": 0.8244897959183674,
+  "class_metrics": {
+    "CHR": {
+      "precision": 0.8532110091743119,
+      "recall": 0.9441624365482234,
+      "f1": 0.8963855421686747
+    },
+    "EPB": {
+      "precision": 0.5925925925925926,
+      "recall": 0.3333333333333333,
+      "f1": 0.4266666666666667
+    }
+  },
+  "confusion_matrix": [
+    [
+      186,
+      11
+    ],
+    [
+      32,
+      16
+    ]
+  ],
+  "confusion_matrix_label_order": [
+    "CHR",
+    "EPB"
+  ],
+  "macro_precision": 0.7229018008834522,
+  "macro_recall": 0.6387478849407784,
+  "macro_f1": 0.6615261044176707,
+  "spark_application_id": "local-1796999835915",
+  "training_rows": 85900,
+  "test_rows": 245,
+  "fit_seconds": 16.0435506740032,
+  "fit_start_epoch": 1796999844.819818,
+  "fit_end_epoch": 1796999860.8633728,
+  "dataset_subset": null,
+  "replication_factor": 100,
+  "spark_master": "local[1]",
+  "driver_memory": "512m"
+}
